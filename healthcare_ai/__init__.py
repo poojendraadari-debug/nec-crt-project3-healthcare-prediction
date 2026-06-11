@@ -1,0 +1,1 @@
+"""Healthcare dashboard package."""
